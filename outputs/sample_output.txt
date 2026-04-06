@@ -1,0 +1,8 @@
+Top Customers:
+             total_spent  order_count
+customer_id                          
+C006                1450            3
+C004                1450            3
+C007                1420            3
+C002                1370            4
+C010                1300            2
